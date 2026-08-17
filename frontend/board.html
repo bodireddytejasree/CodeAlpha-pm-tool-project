@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Board — TaskFlow</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">📋 TaskFlow</a>
+    <nav>
+      <span id="auth-slot"></span>
+    </nav>
+  </header>
+
+  <main class="wide">
+    <p><a href="index.html">&larr; All projects</a></p>
+    <div id="board-header" class="board-header"></div>
+    <div id="board-columns" class="board-columns"></div>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/board.js"></script>
+</body>
+</html>

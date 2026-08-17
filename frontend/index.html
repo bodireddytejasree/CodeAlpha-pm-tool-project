@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">📋 TaskFlow</a>
+    <nav>
+      <span id="auth-slot"></span>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Your Projects</h1>
+    <div id="project-grid" class="project-grid"></div>
+  </main>
+
+  <footer>Mini Project Management Tool — Full Stack Task Demo</footer>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
